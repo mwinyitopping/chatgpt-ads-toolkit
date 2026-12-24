@@ -1,0 +1,14 @@
+{
+  "name": "chatgpt-ads-toolkit",
+  "owner": {
+    "name": "Mwinyi Topping"
+  },
+  "description": "Seven Claude skills for ads inside ChatGPT, in Canada and the US.",
+  "plugins": [
+    {
+      "name": "chatgpt-ads-toolkit",
+      "source": "./",
+      "description": "Ad copy and context hint generators, strategy, policy, tracking, budgets and results for ChatGPT Ads."
+    }
+  ]
+}

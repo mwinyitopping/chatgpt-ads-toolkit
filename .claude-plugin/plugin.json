@@ -1,0 +1,22 @@
+{
+  "name": "chatgpt-ads-toolkit",
+  "version": "1.0.0",
+  "description": "Seven Claude skills for ads inside ChatGPT, bought from OpenAI, in Canada and the US. They write ads within OpenAI's character limits and context hints from a web page, and plan, track, budget and check campaigns, for B2C and B2B. Facts checked December 2026. Plus a short setup skill, so you describe the business once.",
+  "author": {
+    "name": "Mwinyi Topping"
+  },
+  "license": "MIT",
+  "keywords": [
+    "chatgpt-ads",
+    "openai-ads",
+    "ad-copy",
+    "context-hints",
+    "ad-policy",
+    "conversion-tracking",
+    "bidding",
+    "canada",
+    "united-states",
+    "b2b",
+    "b2c"
+  ]
+}
