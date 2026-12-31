@@ -3,7 +3,7 @@
   "owner": {
     "name": "Mwinyi Topping"
   },
-  "description": "Seven Claude skills for ads inside ChatGPT, in Canada and the US.",
+  "description": "Seven skills for ads inside ChatGPT, in Canada and the US.",
   "plugins": [
     {
       "name": "chatgpt-ads-toolkit",

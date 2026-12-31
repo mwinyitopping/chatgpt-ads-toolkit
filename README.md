@@ -1,4 +1,4 @@
-![ChatGPT Ads Toolkit: seven Claude skills for ads inside ChatGPT, in Canada and the US](assets/banner.png)
+![ChatGPT Ads Toolkit: seven skills for ads inside ChatGPT, in Canada and the US](assets/banner.png)
 
 <p align="center">
   <a href="#the-skills">Skills</a> ·
@@ -11,7 +11,7 @@
 
 # ChatGPT Ads Toolkit
 
-Seven skills that help Claude write, plan and check ads that appear inside ChatGPT. You buy those ads from OpenAI. Give it a web page, a file or two sentences about your business. You get ads and context hints to review, then help with budget, tracking and results.
+Seven skills that help your AI assistant write, plan and check ads that appear inside ChatGPT. You buy those ads from OpenAI. Give it a web page, a file or two sentences about your business. You get ads and context hints to review, then help with budget, tracking and results. The skills work in Claude, Codex, Copilot and Gemini.
 
 - **It writes, not only advises.** Six different ads and ten context hints for each customer need, from what you give it.
 - **It counts.** OpenAI's limits are in characters, not words. A script checks every title and description, and shows both.
@@ -37,6 +37,8 @@ New here? Start with [Business setup](skills/business-setup/SKILL.md). You descr
 ## How to use this
 
 You do not write code, and you do not need to learn commands. You install it once, then ask questions in plain words.
+
+Pick your app: [Claude](#in-the-claude-app-web-or-desktop), [Claude Code](#in-claude-code), or [Codex, Copilot and Gemini](#in-codex-microsoft-copilot-or-gemini).
 
 ### In the Claude app (web or desktop)
 
@@ -126,7 +128,7 @@ These ZIPs hold the same skills as the ones for Claude, packed the way Copilot a
 
 Six of the seven skills come with a small script, written in Python. AI models can miscount letters and slip in statistics. With the script, the same ads and data give the same counts and numbers every time, and anyone can check how.
 
-Claude runs it for you. In the app it runs on Claude's side. The scripts work only on the files you give them, need nothing else installed, and never go online.
+Your AI app runs it for you. In the Claude app it runs on Claude's side. The scripts work only on the files you give them, need nothing else installed, and never go online.
 
 ### What to bring
 
@@ -136,16 +138,16 @@ Claude runs it for you. In the app it runs on Claude's side. The scripts work on
 | Budget and strategy | Your margin, or what a customer is worth, and the monthly amount |
 | Results | A CSV export from Ads Manager, and orders or leads from your own system for the same dates |
 
-If Claude cannot open your page, paste its text. Take out names, emails and phone numbers of customers first.
+If the AI cannot open your page, paste its text. Take out names, emails and phone numbers of customers first.
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+Ask: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [linkedin-ads-toolkit](https://github.com/mwinyitopping/linkedin-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
 
-What you say in the chat wins over the file, and Claude points out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
+What you say in the chat wins over the file, and the skills point out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
 
 ### Does it connect to Ads Manager?
 
